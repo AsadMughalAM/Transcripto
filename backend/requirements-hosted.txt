@@ -1,0 +1,9 @@
+# Everything except the local speech model, for servers that use a hosted one.
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.15.0
+httpx==0.29.0
+numpy
+vercel-blob==0.5.1
+psycopg[binary,pool]==3.3.11
