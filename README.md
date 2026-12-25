@@ -64,7 +64,7 @@ How it differs from running it yourself:
 - The browser uploads straight to Blob, because Vercel functions accept only small requests.
 - There is no permanent worker. The open page starts the job, and each request works for up to 5
   minutes. If one is cut off, the next continues from the last finished piece.
-- Files are limited to 50 MB and 30 minutes. `MAX_UPLOAD_MB` and `MAX_DURATION_MINUTES` change that.
+- Files are limited to 50 MB and 3 minutes. `MAX_UPLOAD_MB` and `MAX_DURATION_MINUTES` change that.
 - **There is no password.** Anyone with the address can use up your free limits.
 - Vercel Services and its container runtime are in beta.
 
