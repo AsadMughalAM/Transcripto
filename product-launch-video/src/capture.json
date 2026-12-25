@@ -1,0 +1,277 @@
+{
+ "boxes": {
+  "zone": {
+   "x": 336,
+   "y": 236,
+   "width": 768,
+   "height": 298
+  },
+  "browse": {
+   "x": 662.78125,
+   "y": 373,
+   "width": 114.421875,
+   "height": 36
+  },
+  "row": {
+   "x": 336,
+   "y": 549.4083251953125,
+   "width": 768,
+   "height": 84
+  },
+  "panel": {
+   "x": 336,
+   "y": 263,
+   "width": 768,
+   "height": 219
+  },
+  "enTime": {
+   "x": 45,
+   "y": 185,
+   "width": 56,
+   "height": 24
+  },
+  "edit": {
+   "x": 1108.171875,
+   "y": 122,
+   "width": 69.34375,
+   "height": 32
+  },
+  "download": {
+   "x": 1271.359375,
+   "y": 122,
+   "width": 131.640625,
+   "height": 32
+  },
+  "menu": {
+   "x": 1179,
+   "y": 158,
+   "width": 224,
+   "height": 136
+  },
+  "menuTXT": {
+   "x": 1183,
+   "y": 162,
+   "width": 216,
+   "height": 32
+  },
+  "menuSRT": {
+   "x": 1183,
+   "y": 194,
+   "width": 216,
+   "height": 32
+  },
+  "menuVTT": {
+   "x": 1183,
+   "y": 226,
+   "width": 216,
+   "height": 32
+  },
+  "menuJSON": {
+   "x": 1183,
+   "y": 258,
+   "width": 216,
+   "height": 32
+  },
+  "urTime": {
+   "x": 45,
+   "y": 185,
+   "width": 56,
+   "height": 24
+  }
+ },
+ "data": {
+  "en": {
+   "language": {
+    "code": "en",
+    "name": "English",
+    "confidence": null
+   },
+   "duration": 36.3160625,
+   "segments": [
+    {
+     "id": 0,
+     "start": 0,
+     "end": 4.2599998,
+     "text": "Thanks for joining me today. I want to start with a simple question.",
+     "edited": false
+    },
+    {
+     "id": 1,
+     "start": 5.2,
+     "end": 10.38,
+     "text": "Where do your best ideas come from? For me, it is always a conversation.",
+     "edited": false
+    },
+    {
+     "id": 2,
+     "start": 11.46,
+     "end": 15.54,
+     "text": "Someone says something small, and it changes how you see the whole problem.",
+     "edited": false
+    },
+    {
+     "id": 3,
+     "start": 16.4,
+     "end": 21.26,
+     "text": "The trouble is remembering it. You finish a great call, and an hour later,",
+     "edited": false
+    },
+    {
+     "id": 4,
+     "start": 21.72,
+     "end": 25.779999,
+     "text": "the exact words are gone. So I started recording everything.",
+     "edited": false
+    },
+    {
+     "id": 5,
+     "start": 25.779999,
+     "end": 32.859997,
+     "text": "interviews, meetings, even voice notes on a walk. Then I read them back the next morning.",
+     "edited": false
+    },
+    {
+     "id": 6,
+     "start": 33.719997,
+     "end": 35.5,
+     "text": "That is where the good parts show up.",
+     "edited": false
+    }
+   ],
+   "rows": [
+    {
+     "x": 33,
+     "y": 175,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 218.1875,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 261.375,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 304.5625,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 347.75,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 390.9375,
+     "width": 1374,
+     "height": 43.1875
+    },
+    {
+     "x": 33,
+     "y": 434.125,
+     "width": 1374,
+     "height": 43.1875
+    }
+   ]
+  },
+  "ur": {
+   "language": {
+    "code": "ur",
+    "name": "Urdu",
+    "confidence": null
+   },
+   "duration": 26.77,
+   "segments": [
+    {
+     "id": 0,
+     "start": 0,
+     "end": 5.2999997,
+     "text": "آرجنٹائن دنیا میں سب سے بہترین پولو ٹیموں اور کھلاڑیوں کی وجہ سے مشہور ہے",
+     "edited": false
+    },
+    {
+     "id": 1,
+     "start": 5.2999997,
+     "end": 9.76,
+     "text": "یہ پارک انیس ہزار پانچ سو کلومیٹر رقبے پر محیط ہے",
+     "edited": false
+    },
+    {
+     "id": 2,
+     "start": 9.76,
+     "end": 13.46,
+     "text": "یہ چودہ مختلف ماحولیاتی علاقوں میں تقسیم ہوا ہے",
+     "edited": false
+    },
+    {
+     "id": 3,
+     "start": 13.46,
+     "end": 18.58,
+     "text": "کچھ جانور جیسے ہاتھی اور جراف کاروں کے قریب آ جاتے ہیں",
+     "edited": false
+    },
+    {
+     "id": 4,
+     "start": 18.58,
+     "end": 23.06,
+     "text": "ہم ماحولیاتی تحریک میں شامل ہو سکتے ہیں اور ہم سرگرم رکن بن سکتے ہیں",
+     "edited": false
+    },
+    {
+     "id": 5,
+     "start": 23.06,
+     "end": 26.18,
+     "text": "تاکہ کسی حد تک مستقبل کی تکلیف کو کم کیا جا سکے",
+     "edited": false
+    }
+   ],
+   "rows": [
+    {
+     "x": 33,
+     "y": 175,
+     "width": 1374,
+     "height": 56
+    },
+    {
+     "x": 33,
+     "y": 231,
+     "width": 1374,
+     "height": 56
+    },
+    {
+     "x": 33,
+     "y": 287,
+     "width": 1374,
+     "height": 56
+    },
+    {
+     "x": 33,
+     "y": 343,
+     "width": 1374,
+     "height": 56
+    },
+    {
+     "x": 33,
+     "y": 399,
+     "width": 1374,
+     "height": 56
+    },
+    {
+     "x": 33,
+     "y": 455,
+     "width": 1374,
+     "height": 56
+    }
+   ]
+  }
+ }
+}

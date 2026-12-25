@@ -1,0 +1,5 @@
+node_modules/
+.remotion/
+output/tmp/
+out/
+output/*.mp4
