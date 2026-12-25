@@ -11,9 +11,9 @@ export function ProcessingPanel({ job }: { job: Job }) {
   const current = queued ? 1 : stages.findIndex((s) => s.key === job.status);
   const percent = Math.round(job.progress * 100);
 
-  let message = "You can leave this page. Processing continues in the background.";
+  let message = "You can leave this page. If processing pauses, it continues when you come back.";
   if (job.detail) message = job.detail;
-  else if (queued) message = "Waiting for the files ahead of this one.";
+  else if (queued) message = "Waiting to start.";
   else if (job.status === "transcribing" && job.duration)
     message = `${formatTime(job.processed_seconds)} of ${formatTime(job.duration)} transcribed`;
 
